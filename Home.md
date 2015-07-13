@@ -1,4 +1,4 @@
-My KPI
+### My KPI
 
 1. Overview:
 MyKPI is a solution to manage KPI and compare with other peoples in company. The user can input sale amount, order, cv sent, interview, placement every day, the notification will be sent at 5 PM every day to remind user input KPI. User can compare my value with top, average sale's value in last month by Gauge chart, or review last 6 months's values by Line chart. Ranking list will arrange sale value's from highest to lowest, so user can see sale arrange list in their company.

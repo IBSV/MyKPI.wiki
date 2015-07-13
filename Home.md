@@ -7,33 +7,42 @@ MyKPI is a solution to manage KPI and compare with other peoples in company. The
 
 3. User Case Diagram:
 ![](https://github.com/IBSV/MyKPI/blob/master/diagrams/usercase.png)
+
 4. Sequence Diagram:
 
 4.1. Login:
 	![](https://github.com/IBSV/MyKPI/blob/master/diagrams/login_sequence.png)
+
 4.2. Dashboard:
 ![](https://github.com/IBSV/MyKPI/blob/master/diagrams/dashboard_sequence.png)
+
 4.3. Setting:
 ![](https://github.com/IBSV/MyKPI/blob/master/diagrams/setting_sequence.png)
+
 4.4. Input KPI:
 ![](https://github.com/IBSV/MyKPI/blob/master/diagrams/input_kpi_sequence.png)
+
 4.5. Profile:
 ![](https://github.com/IBSV/MyKPI/blob/master/diagrams/profile_sequence.png)
+
 4.6. Ranking:
 ![](https://github.com/IBSV/MyKPI/blob/master/diagrams/ranking_sequence.png)
+
 5. User Inteface Design:
+
 5.1. Login:
+![](https://github.com/IBSV/MyKPI/blob/master/UserInterface/login.png)
 
 5.2. Dashboard:
-
-
+![](https://github.com/IBSV/MyKPI/blob/master/UserInterface/dashboard.png)
 
 5.3. Ranking:
-	
+![](https://github.com/IBSV/MyKPI/blob/master/UserInterface/ranking.png)
+
 5.4. Setting:
 	
 5.5. Input KPI:
-
+![](https://github.com/IBSV/MyKPI/blob/master/UserInterface/input_kpi.png)
 
 5.6. Profile:
-	
+https://github.com/IBSV/MyKPI/blob/master/UserInterface/profile.png

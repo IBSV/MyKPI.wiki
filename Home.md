@@ -6,6 +6,18 @@ MyKPI is a solution to manage KPI and compare with other peoples in company. The
 
 **2. System Enviroment:**
 
+Categories
+Technologies
+Operation System
+IOS 7, 8...
+Languages
+Objective C, Swift
+Devices support
+Iphone 4, 4s, 5, 5s, 6, 6 plus
+Tool
+Xcode
+
+
 **3. User Case Diagram:**
 
 ![](https://github.com/IBSV/MyKPI/blob/master/diagrams/usercase.png)

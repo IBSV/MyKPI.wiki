@@ -31,18 +31,23 @@ MyKPI is a solution to manage KPI and compare with other peoples in company. The
 5. User Inteface Design:
 
 5.1. Login:
+
 ![](https://github.com/IBSV/MyKPI/blob/master/UserInterface/login.png)
 
 5.2. Dashboard:
+
 ![](https://github.com/IBSV/MyKPI/blob/master/UserInterface/dashboard.png)
 
 5.3. Ranking:
+
 ![](https://github.com/IBSV/MyKPI/blob/master/UserInterface/ranking.png)
 
 5.4. Setting:
 	
 5.5. Input KPI:
+
 ![](https://github.com/IBSV/MyKPI/blob/master/UserInterface/input_kpi.png)
 
 5.6. Profile:
+
 https://github.com/IBSV/MyKPI/blob/master/UserInterface/profile.png

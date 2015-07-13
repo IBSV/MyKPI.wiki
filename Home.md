@@ -10,7 +10,7 @@ Operation System: IOS 7, 8...
 
 Languages: Objective C, Swift
 
-Devices support: Iphone 4, 4s, 5, 5s, 6, 6 plus
+Support Devices: Iphone 4, 4s, 5, 5s, 6, 6 plus
 
 Tool: Xcode
 

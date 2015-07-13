@@ -50,4 +50,4 @@ MyKPI is a solution to manage KPI and compare with other peoples in company. The
 
 5.6. Profile:
 
-https://github.com/IBSV/MyKPI/blob/master/UserInterface/profile.png
+![](https://github.com/IBSV/MyKPI/blob/master/UserInterface/profile.png)
